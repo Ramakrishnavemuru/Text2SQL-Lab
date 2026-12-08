@@ -1,0 +1,97 @@
+question,schema,reference_sql,before_sql,before_ms
+what are all the district with incumbent being sam hobbs,"CREATE TABLE table_1342270_3 (district VARCHAR, incumbent VARCHAR)","SELECT district FROM table_1342270_3 WHERE incumbent = ""Sam Hobbs""","```sql
+SELECT district FROM table_1342270_3 WHERE incumbent = 'sam hobbs';
+```",2499.69
+How many episodes had a broadcast date and run time of 24:43?,"CREATE TABLE table_1429629_1 (broadcast_date VARCHAR, run_time VARCHAR)","SELECT COUNT(broadcast_date) FROM table_1429629_1 WHERE run_time = ""24:43""","```sql
+SELECT COUNT(*) AS episode_count
+FROM table_1429629_1
+WHERE broadcast_date = '24:43' AND run_time = '24:43';
+```",4824.62
+Where is the location with a record of 50-19?,"CREATE TABLE table_name_34 (location VARCHAR, record VARCHAR)","SELECT location FROM table_name_34 WHERE record = ""50-19""","```sql
+SELECT location FROM table_name_34 WHERE record = '50-19';
+```",1305.15
+What date did the International Gold Cup take place?,"CREATE TABLE table_name_69 (date VARCHAR, name VARCHAR)","SELECT date FROM table_name_69 WHERE name = ""international gold cup""","```sql
+SELECT date FROM table_name_69 WHERE name = 'International Gold Cup'
+```",1252.14
+Name the NS with normal total of 102,"CREATE TABLE table_name_11 (ns VARCHAR, normal_total VARCHAR)","SELECT ns FROM table_name_11 WHERE normal_total = ""102""","```sql
+SELECT ns FROM table_name_11 WHERE normal_total = '102';
+```",1335.84
+What is the result for the Toscane Horse in the freestyle test?,"CREATE TABLE table_name_60 (result VARCHAR, horse VARCHAR, event VARCHAR)","SELECT result FROM table_name_60 WHERE horse = ""toscane"" AND event = ""freestyle test""","```sql
+SELECT result FROM table_name_60 WHERE horse = 'Toscane' AND event = 'freestyle';
+```",1432.84
+What is the id and trade name of the medicines can interact with at least 3 enzymes?,"CREATE TABLE medicine (id VARCHAR, trade_name VARCHAR); CREATE TABLE medicine_enzyme_interaction (medicine_id VARCHAR)","SELECT T1.id, T1.trade_name FROM medicine AS T1 JOIN medicine_enzyme_interaction AS T2 ON T2.medicine_id = T1.id GROUP BY T1.id HAVING COUNT(*) >= 3","```sql
+SELECT m1.id, m1.trade_name
+FROM medicine m1
+JOIN medicine_enzyme_interaction mei ON m1.id = mei.medicine_id
+GROUP BY m1.id, m1.trade_name
+HAVING COUNT(DISTINCT mei.enzyme) >= 3;
+```",2990.08
+What is the total number of points for a total pld less than 38?,"CREATE TABLE table_name_24 (total_pts VARCHAR, total_pld INTEGER)",SELECT COUNT(total_pts) FROM table_name_24 WHERE total_pld < 38,"```sql
+SELECT COUNT(total_pts) AS total_points FROM table_name_24 WHERE total_pld < 38;
+```",1273.93
+Which Tournament has a Partner of martín rodríguez?,"CREATE TABLE table_name_19 (tournament VARCHAR, partner VARCHAR)","SELECT tournament FROM table_name_19 WHERE partner = ""martín rodríguez""","```sql
+SELECT tournament FROM table_name_19 WHERE partner = 'martín rodríguez';
+```",1117.12
+Who wrote the episode that has the production code ad1c05?,"CREATE TABLE table_name_4 (written_by VARCHAR, production_code VARCHAR)","SELECT written_by FROM table_name_4 WHERE production_code = ""ad1c05""","```sql
+SELECT written_by FROM table_name_4 WHERE production_code = 'ad1c05';
+```",1162.01
+Show all party names and their region names.,"CREATE TABLE region (region_name VARCHAR, region_id VARCHAR); CREATE TABLE party (party_name VARCHAR, region_id VARCHAR)","SELECT T1.party_name, T2.region_name FROM party AS T1 JOIN region AS T2 ON T1.region_id = T2.region_id","```sql
+SELECT party_name, region_name FROM party;
+```",644.89
+What was the capacity for the Denver Broncos?,"CREATE TABLE table_28884858_2 (capacity_percentage VARCHAR, team VARCHAR)","SELECT capacity_percentage FROM table_28884858_2 WHERE team = ""Denver Broncos""","```sql
+SELECT capacity_percentage FROM table_28884858_2 WHERE team = 'Denver Broncos';
+```",1277.4
+What's greatest attendance on May 7?,"CREATE TABLE table_name_89 (attendance INTEGER, date VARCHAR)","SELECT MAX(attendance) FROM table_name_89 WHERE date = ""may 7""","```sql
+SELECT MAX(attendance) AS max_attendance FROM table_name_89 WHERE date = 'May 7';
+```",1557.62
+What is the round where winners from the previous round totals 8?,"CREATE TABLE table_18328569_1 (round VARCHAR, winners_from_previous_round VARCHAR)","SELECT round FROM table_18328569_1 WHERE winners_from_previous_round = ""8""","```sql
+SELECT round FROM table_18328569_1 WHERE winners_from_previous_round = '8';
+```",1674.63
+What was the visiting team for the game that ended 82-75?,"CREATE TABLE table_name_51 (visitor VARCHAR, score VARCHAR)","SELECT visitor FROM table_name_51 WHERE score = ""82-75""","```sql
+SELECT visitor FROM table_name_51 WHERE score = '82-75';
+```",1472.16
+What is the sum of PTS when there is a PCT smaller than 0.1?,"CREATE TABLE table_name_11 (pts INTEGER, pct INTEGER)",SELECT SUM(pts) FROM table_name_11 WHERE pct < 0.1,"```sql
+SELECT SUM(pts) FROM table_name_11 WHERE pct < 0.1;
+```",1096.34
+What is the name of the Malta vessel built after 2010 that is a GL class Panamax vessel?,"CREATE TABLE table_name_56 (vessel_name VARCHAR, built VARCHAR, class VARCHAR, flag VARCHAR, type VARCHAR)","SELECT vessel_name FROM table_name_56 WHERE flag = ""malta"" AND type = ""panamax"" AND class = ""gl"" AND built > 2010","```sql
+SELECT vessel_name FROM table_name_56 WHERE built > '2010' AND class = 'GL' AND type = 'Panamax' AND flag = 'Malta';
+```",1982.36
+Which Home team that has a Tie no of 20?,"CREATE TABLE table_name_74 (home_team VARCHAR, tie_no VARCHAR)","SELECT home_team FROM table_name_74 WHERE tie_no = ""20""","```sql
+SELECT home_team FROM table_name_74 WHERE tie_no = '20';
+```",1002.75
+What round does Bryan Berard do?,"CREATE TABLE table_name_64 (round VARCHAR, player VARCHAR)","SELECT round FROM table_name_64 WHERE player = ""bryan berard""","```sql
+SELECT round FROM table_name_64 WHERE player = 'Bryan Berard';
+```",1020.02
+Name the number of nat for total g of 6,"CREATE TABLE table_22542179_3 (nat VARCHAR, total_g VARCHAR)",SELECT COUNT(nat) FROM table_22542179_3 WHERE total_g = 6,"```sql
+SELECT COUNT(nat) FROM table_22542179_3 WHERE total_g = '6';
+```",1400.68
+What is Hasan Shah's hometown?,"CREATE TABLE table_name_40 (hometown VARCHAR, name VARCHAR)","SELECT hometown FROM table_name_40 WHERE name = ""hasan shah""","```sql
+SELECT hometown FROM table_name_40 WHERE name = 'Hasan Shah';
+```",988.47
+What date was the opposing team Poverty Bay?,"CREATE TABLE table_name_94 (date VARCHAR, opposing_team VARCHAR)","SELECT date FROM table_name_94 WHERE opposing_team = ""poverty bay""","```sql
+SELECT date FROM table_name_94 WHERE opposing_team = 'Poverty Bay'
+```",1022.05
+What was the rating of the episode with an overall ranking of 190?,"CREATE TABLE table_16993379_1 (rating VARCHAR, rank__overall_ VARCHAR)","SELECT rating FROM table_16993379_1 WHERE rank__overall_ = ""190""","```sql
+SELECT rating FROM table_16993379_1 WHERE rank__overall_ = '190';
+```",1505.57
+What is the average number of draws that have a total of 1 and a goal difference of 2:0?,"CREATE TABLE table_name_67 (draws INTEGER, total VARCHAR, goal_difference VARCHAR)","SELECT AVG(draws) FROM table_name_67 WHERE total = 1 AND goal_difference = ""2:0""","```sql
+SELECT AVG(draws) FROM table_name_67 WHERE total = '1' AND goal_difference = '2'
+```",1777.61
+What game was played at Omni Coliseum with a w 105-95 score?,"CREATE TABLE table_name_32 (game VARCHAR, location_attendance VARCHAR, score VARCHAR)","SELECT game FROM table_name_32 WHERE location_attendance = ""omni coliseum"" AND score = ""w 105-95""","```sql
+SELECT game FROM table_name_32 WHERE location_attendance = 'Omni Coliseum' AND score LIKE '%w 105-95%';
+```",2298.2
+What is the tyres for the JBW type 2 chassis?,"CREATE TABLE table_name_70 (tyres VARCHAR, chassis VARCHAR)","SELECT tyres FROM table_name_70 WHERE chassis = ""jbw type 2""","```sql
+SELECT tyres FROM table_name_70 WHERE chassis = 'JBW type 2';
+```",1099.89
+Name the chassis for alta,"CREATE TABLE table_21977704_1 (chassis VARCHAR, constructor VARCHAR)","SELECT chassis FROM table_21977704_1 WHERE constructor = ""Alta""","```sql
+SELECT chassis FROM table_21977704_1 WHERE constructor = 'alta';
+```",1202.6
+What was the record for the Orangemen when they played against Army?,"CREATE TABLE table_23346983_1 (record VARCHAR, opponent VARCHAR)","SELECT record FROM table_23346983_1 WHERE opponent = ""Army""","```sql
+SELECT record FROM table_23346983_1 WHERE opponent = 'Army' AND record IS NOT NULL;
+```",1482.94
+with a record of 68-80 what was the loss?,"CREATE TABLE table_name_67 (loss VARCHAR, record VARCHAR)","SELECT loss FROM table_name_67 WHERE record = ""68-80""","```sql
+SELECT loss FROM table_name_67 WHERE record = '68-80';
+```",1111.67
+what's the current country of location with operational period  of summer of 1941 to 28 june 1944,"CREATE TABLE table_10335_1 (current_country_of_location VARCHAR, operational VARCHAR)","SELECT current_country_of_location FROM table_10335_1 WHERE operational = ""Summer of 1941 to 28 June 1944""","```sql
+SELECT current_country_of_location FROM table_10335_1 WHERE operational = 'summer of 1941 to 28 june 1944' AND DATE_FORMAT(operational, '%Y') BETWEEN '1941' AND '1944';
+```",3071.67
